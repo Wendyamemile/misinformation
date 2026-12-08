@@ -1,0 +1,14 @@
+pandas
+numpy
+scikit-learn
+sentence-transformers
+xgboost
+shap
+lime
+matplotlib
+seaborn
+joblib
+jupyter
+jupyterlab
+ipykernel
+ipywidgets
