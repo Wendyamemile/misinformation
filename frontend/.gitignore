@@ -1,0 +1,9 @@
+node_modules/
+.next/
+.nuxt/
+.output/
+.svelte-kit/
+.angular/
+build/
+dist/
+.env

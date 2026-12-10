@@ -1,0 +1,22 @@
+services:
+  api:
+    build: .
+    ports:
+      - "${PORT:-8080}:8080"
+    environment:
+      PORT: "8080"
+      CORS_ALLOWED_ORIGINS: "${CORS_ALLOWED_ORIGINS:-http://localhost:3000,http://127.0.0.1:3000}"
+      ML_WORKER_URL: "http://worker:8001"
+      TFIDF_MODEL_PATH: "models/tfidf.json"
+    restart: unless-stopped
+  worker:
+    build:
+      context: .
+      dockerfile: worker/Dockerfile
+    environment:
+      MINILM_MODEL: "${MINILM_MODEL:-sentence-transformers/all-MiniLM-L6-v2}"
+    volumes:
+      - model-cache:/cache/huggingface
+    restart: unless-stopped
+volumes:
+  model-cache:

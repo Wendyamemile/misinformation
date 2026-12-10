@@ -1,0 +1,388 @@
+{
+  "models": [
+    {
+      "Model": "TF-IDF + Logistic Regression",
+      "Accuracy": "0.827016520894072",
+      "Precision": "0.6013590033975085",
+      "Recall": "0.7447405329593267",
+      "F1-score": "0.6654135338345865",
+      "Macro F1": "0.7743843553838725"
+    },
+    {
+      "Model": "MiniLM + Logistic Regression",
+      "Accuracy": "0.760932944606414",
+      "Precision": "0.4887892376681614",
+      "Recall": "0.7643758765778401",
+      "F1-score": "0.5962800875273523",
+      "Macro F1": "0.7132343833863177"
+    },
+    {
+      "Model": "TF-IDF + MiniLM (Probability Averaging)",
+      "Accuracy": "0.8179462261094914",
+      "Precision": "0.5805763073639274",
+      "Recall": "0.7629733520336606",
+      "F1-score": "0.6593939393939394",
+      "Macro F1": "0.76758379551483"
+    },
+    {
+      "Model": "Hybrid XGBoost with Text Features",
+      "Accuracy": "0.801101",
+      "Precision": "0.547459",
+      "Recall": "0.800842",
+      "F1-score": "0.650342",
+      "Macro F1": "0.755682"
+    },
+    {
+      "Model": "Hybrid XGBoost without Text Features",
+      "Accuracy": "0.803693",
+      "Precision": "0.551098",
+      "Recall": "0.809257",
+      "F1-score": "0.655682",
+      "Macro F1": "0.759196"
+    }
+  ],
+  "test": {
+    "Model": "TF-IDF + Logistic Regression",
+    "Accuracy": "0.8131476683937824",
+    "Precision": "0.5776255707762558",
+    "Recall": "0.7096774193548387",
+    "F1-score": "0.6368785399622404",
+    "Macro F1": "0.7555441315464134"
+  },
+  "examples": [
+    {
+      "Headline": "NASA announces new mission to explore the Moon",
+      "Prediction": "Real",
+      "Real Probability": "80.17",
+      "Fake Probability": "19.83"
+    },
+    {
+      "Headline": "Celebrity reveals shocking secret that will change everyone's life forever",
+      "Prediction": "Real",
+      "Real Probability": "67.66",
+      "Fake Probability": "32.34"
+    },
+    {
+      "Headline": "Kim Kardashian shares new family photos on Instagram",
+      "Prediction": "Real",
+      "Real Probability": "70.51",
+      "Fake Probability": "29.49"
+    },
+    {
+      "Headline": "Scientists discover a secret planet that gives humans eternal life",
+      "Prediction": "Real",
+      "Real Probability": "62.22",
+      "Fake Probability": "37.78"
+    },
+    {
+      "Headline": "Government confirms that smartphones can read people's dreams",
+      "Prediction": "Real",
+      "Real Probability": "73.17",
+      "Fake Probability": "26.83"
+    },
+    {
+      "Headline": "Millionaire gives every person who shares his post one million dollars",
+      "Prediction": "Real",
+      "Real Probability": "91.28",
+      "Fake Probability": "8.72"
+    }
+  ],
+  "shap": [
+    {
+      "Feature": "TF-IDF probability",
+      "Mean Absolute SHAP": "1.2914251"
+    },
+    {
+      "Feature": "MiniLM probability",
+      "Mean Absolute SHAP": "0.55500793"
+    }
+  ],
+  "errors": [
+    {
+      "title": "NBC’s Production of ‘Bye Bye Birdie Live’ With Jennifer Lopez Pushed Again (EXCLUSIVE)",
+      "label": "0",
+      "actual_label": "Real",
+      "predicted_label": "Fake"
+    },
+    {
+      "title": "Did you like Gal Gadot as Wonder Woman?",
+      "label": "0",
+      "actual_label": "Real",
+      "predicted_label": "Fake"
+    },
+    {
+      "title": "How Khloe Kardashian found out about the Tristan Thompson cheating scandal",
+      "label": "0",
+      "actual_label": "Real",
+      "predicted_label": "Fake"
+    },
+    {
+      "title": "Selena Gomez's mom admits to tension with her over Justin Bieber",
+      "label": "0",
+      "actual_label": "Real",
+      "predicted_label": "Fake"
+    },
+    {
+      "title": "Kim and Kanye named their new baby girl Chicago West, and the city is loving the attention",
+      "label": "0",
+      "actual_label": "Real",
+      "predicted_label": "Fake"
+    },
+    {
+      "title": "Blake Shelton Won't Confirm 'Karma' Tweet Was About Miranda Lambert, Calls It a 'Personal Thing'",
+      "label": "0",
+      "actual_label": "Real",
+      "predicted_label": "Fake"
+    },
+    {
+      "title": "This sandwich shop offered Liam Neeson free food — and then he showed up to collect",
+      "label": "0",
+      "actual_label": "Real",
+      "predicted_label": "Fake"
+    },
+    {
+      "title": "Kim Kardashian Sets the Record Straight: Kanye West, Not Monica Rose, Was Responsible for My Style…",
+      "label": "0",
+      "actual_label": "Real",
+      "predicted_label": "Fake"
+    },
+    {
+      "title": "Kylie Jenner Just Wants to Be Normal",
+      "label": "0",
+      "actual_label": "Real",
+      "predicted_label": "Fake"
+    },
+    {
+      "title": "Watch Kendall Jenner Ask Herself Some Existential Questions",
+      "label": "0",
+      "actual_label": "Real",
+      "predicted_label": "Fake"
+    },
+    {
+      "title": "Lamar Odom offers some advice for Rob Kardashian amid Blac Chyna drama",
+      "label": "0",
+      "actual_label": "Real",
+      "predicted_label": "Fake"
+    },
+    {
+      "title": "Matt Lauer is swaddled by Savannah Guthrie on Today show",
+      "label": "0",
+      "actual_label": "Real",
+      "predicted_label": "Fake"
+    },
+    {
+      "title": "Behold: Kylie Jenner's Secret to Perfectly Shaped Brows",
+      "label": "0",
+      "actual_label": "Real",
+      "predicted_label": "Fake"
+    },
+    {
+      "title": "Jennifer Garner Gets Scared, Raps About Motherhood and Does Farm Animal Impressions While Co-Hosting 'Ellen'",
+      "label": "0",
+      "actual_label": "Real",
+      "predicted_label": "Fake"
+    },
+    {
+      "title": "Nina Dobrev Explains Why She Exited ‘The Vampire Diaries’",
+      "label": "0",
+      "actual_label": "Real",
+      "predicted_label": "Fake"
+    },
+    {
+      "title": "Gwyneth Paltrow and Brad Falchuk Confirm Their Engagement: 'We Feel Incredibly Lucky'",
+      "label": "0",
+      "actual_label": "Real",
+      "predicted_label": "Fake"
+    },
+    {
+      "title": "Vili Fulaau claims he and ex-teacher are still in love",
+      "label": "0",
+      "actual_label": "Real",
+      "predicted_label": "Fake"
+    },
+    {
+      "title": "Learn Which Celebrities Have Secret Social Media Accounts And Why",
+      "label": "0",
+      "actual_label": "Real",
+      "predicted_label": "Fake"
+    },
+    {
+      "title": "Zayn Malik and Gigi Hadid's relationship timeline",
+      "label": "0",
+      "actual_label": "Real",
+      "predicted_label": "Fake"
+    },
+    {
+      "title": "Celebrities with tattooed eyebrows, including Helen Mirren, Coleen Rooney & Michelle Keegan",
+      "label": "0",
+      "actual_label": "Real",
+      "predicted_label": "Fake"
+    },
+    {
+      "title": "Harry and Meghan honeymoon REVEALED: Romantic island 'confident' Royal couple coming",
+      "label": "1",
+      "actual_label": "Fake",
+      "predicted_label": "Real"
+    },
+    {
+      "title": "RIP, Jack: Mandy Moore shares cast reaction to tragic 'This Is Us' episode",
+      "label": "1",
+      "actual_label": "Fake",
+      "predicted_label": "Real"
+    },
+    {
+      "title": "Oops! Savannah Guthrie Apologizes After Accidentally Swearing on the Today Show",
+      "label": "1",
+      "actual_label": "Fake",
+      "predicted_label": "Real"
+    },
+    {
+      "title": "Emmys 2017: What the Nominees Are Saying",
+      "label": "1",
+      "actual_label": "Fake",
+      "predicted_label": "Real"
+    },
+    {
+      "title": "2018 Oscars Winners: Full List – Variety",
+      "label": "1",
+      "actual_label": "Fake",
+      "predicted_label": "Real"
+    },
+    {
+      "title": "Liam Payne’s Solo Career Has Started With a One Direction Diss",
+      "label": "1",
+      "actual_label": "Fake",
+      "predicted_label": "Real"
+    },
+    {
+      "title": "Taylor Swift alleged stalker arrested with knife, rope outside singer’s home",
+      "label": "1",
+      "actual_label": "Fake",
+      "predicted_label": "Real"
+    },
+    {
+      "title": "Sarah Jessica Parker: Kim Cattrall ‘said things that were really hurtful about me’",
+      "label": "1",
+      "actual_label": "Fake",
+      "predicted_label": "Real"
+    },
+    {
+      "title": "Miranda Kerr and Snapchat CEO Evan Spiegel Are Engaged! Check Out Her Dazzling Diamond Ring",
+      "label": "1",
+      "actual_label": "Fake",
+      "predicted_label": "Real"
+    },
+    {
+      "title": "Harrison Ford: ‘Carrie Fisher Was A Tranny’",
+      "label": "1",
+      "actual_label": "Fake",
+      "predicted_label": "Real"
+    },
+    {
+      "title": "‘Mamma Mia! Here We Go Again’ Director Ol Parker on Casting Cher: ‘I Refused to Contemplate Anyone Else’",
+      "label": "1",
+      "actual_label": "Fake",
+      "predicted_label": "Real"
+    },
+    {
+      "title": "seniors_selfhelp",
+      "label": "1",
+      "actual_label": "Fake",
+      "predicted_label": "Real"
+    },
+    {
+      "title": "Holy Smokes, Batman! Ben Affleck Looks A Little Different Lately",
+      "label": "1",
+      "actual_label": "Fake",
+      "predicted_label": "Real"
+    },
+    {
+      "title": "Megyn Kelly trashes Donna Karan for defending Harvey Weinstein",
+      "label": "1",
+      "actual_label": "Fake",
+      "predicted_label": "Real"
+    },
+    {
+      "title": "Taryn Manning is not leaving 'Orange is The New Black'",
+      "label": "1",
+      "actual_label": "Fake",
+      "predicted_label": "Real"
+    },
+    {
+      "title": "Kate Hudson Reveals She Is Pregnant With Third Child",
+      "label": "1",
+      "actual_label": "Fake",
+      "predicted_label": "Real"
+    },
+    {
+      "title": "Amber Rose Asked Club Not To Play Songs By Her Exes",
+      "label": "1",
+      "actual_label": "Fake",
+      "predicted_label": "Real"
+    },
+    {
+      "title": "Selena Gomez Delivers Emotional First Performance of 'Wolves' at the AMAs -- Watch!",
+      "label": "1",
+      "actual_label": "Fake",
+      "predicted_label": "Real"
+    },
+    {
+      "title": "Drake suing Pusha T for using black face photo.",
+      "label": "1",
+      "actual_label": "Fake",
+      "predicted_label": "Real"
+    },
+    {
+      "title": "Golden Globes Women Speak Out In Unity About Sexual Harassment",
+      "label": "1",
+      "actual_label": "Fake",
+      "predicted_label": "Real"
+    }
+  ],
+  "lime": {
+    "text": "14 Celebrity Mother's Day Instagram Posts That Will Give You SERIOUS FEELS.",
+    "weights": [
+      [
+        "Celebrity",
+        0.16846967725612574
+      ],
+      [
+        "Instagram",
+        -0.1427050902683395
+      ],
+      [
+        "Day",
+        -0.1255559880348172
+      ],
+      [
+        "FEELS",
+        0.06788227593243716
+      ],
+      [
+        "Mother",
+        -0.06000966341821508
+      ],
+      [
+        "Posts",
+        -0.042171414182532015
+      ],
+      [
+        "Give",
+        -0.041060034419341813
+      ],
+      [
+        "You",
+        -0.038256742425725396
+      ],
+      [
+        "s",
+        -0.022095987451549257
+      ],
+      [
+        "SERIOUS",
+        0.00995801423601913
+      ]
+    ],
+    "real": 0.8560751080513
+  }
+}
