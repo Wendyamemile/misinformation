@@ -1,0 +1,6 @@
+test_category,total_results,relevant_results,precision
+AI,1,1,1.0
+Climate,5,3,0.6
+Political,2,1,0.5
+Technology,1,1,1.0
+Vaccine,5,3,0.6
