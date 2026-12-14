@@ -1,0 +1,7 @@
+cat > requirements-app.txt <<'EOF'
+gradio
+pandas
+numpy
+scikit-learn
+joblib
+EOF
